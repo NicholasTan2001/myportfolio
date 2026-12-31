@@ -10,6 +10,13 @@ It serves as a place for recruiters, developers and visitors to learn more about
 
 Visit my portfolio: https://nicholastan2001.github.io/myportfolio/
 
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Tailwind CSS
+
 ## Features
 
 -  Introduction:  Learn about my background and introduction.
